@@ -1,0 +1,4 @@
+
+build/
+uuidgen.egg-info/
+__pycache__/
